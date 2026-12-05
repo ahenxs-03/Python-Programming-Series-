@@ -1,0 +1,1 @@
+Line 1This is write line  write lines take an iterable as input and sent back line in file
